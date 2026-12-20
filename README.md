@@ -126,8 +126,6 @@ names used when uploading them to this repository.*
 
 https://public.tableau.com/app/profile/vaishnavi.jadhav2095/viz/GlobalSuperstore-SalesBusinessAnalyticsDashboard/GLOBALSUPERSTORESALESBUSINESSANALYTICSDASHBOARD
 
-> Replace the placeholder link above with the URL of your published
-> Tableau Public dashboard.
 
 ## 📚 Dataset
 This project uses the **Global Superstore** sample dataset, which
