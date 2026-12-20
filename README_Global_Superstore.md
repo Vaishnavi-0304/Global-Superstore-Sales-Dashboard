@@ -1,4 +1,3 @@
-::: {align="center"}
 # 🌍 Global Superstore Sales Dashboard
 
 ### Turning sales data into meaningful business insights with Tableau
@@ -132,7 +131,6 @@ Public](ADD_YOUR_TABLEAU_PUBLIC_LINK_HERE)**
 > Tableau Public dashboard.
 
 ## 📚 Dataset
-
 This project uses the **Global Superstore** sample dataset, which
 contains information about orders, customers, products, sales, profit,
 shipping, and geographical regions.
@@ -140,7 +138,6 @@ shipping, and geographical regions.
 The dataset is used for learning and portfolio demonstration purposes.
 
 ## 🙋‍♀️ About Me
-
 I'm **Vaishnavi Pravin Jadhav**, a Computer Science and Design
 undergraduate interested in data analytics and data visualization.
 Through projects like this, I'm building practical skills in exploring
@@ -149,10 +146,7 @@ dashboards.
 
 I'm continuously learning and looking forward to applying these skills
 to real-world business problems.
-
 ------------------------------------------------------------------------
-
-::: {align="center"}
 ### ✨ Thank you for visiting!
 
 If you find this project useful, feel free to explore the dashboard and
