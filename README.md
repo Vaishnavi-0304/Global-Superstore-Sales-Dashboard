@@ -124,8 +124,7 @@ names used when uploading them to this repository.*
 
 ### 🔗 Live Tableau Dashboard
 
-**[View the Interactive Dashboard on Tableau
-Public](ADD_YOUR_TABLEAU_PUBLIC_LINK_HERE)**
+https://public.tableau.com/app/profile/vaishnavi.jadhav2095/viz/GlobalSuperstore-SalesBusinessAnalyticsDashboard/GLOBALSUPERSTORESALESBUSINESSANALYTICSDASHBOARD
 
 > Replace the placeholder link above with the URL of your published
 > Tableau Public dashboard.
